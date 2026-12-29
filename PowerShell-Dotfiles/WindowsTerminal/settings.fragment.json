@@ -1,0 +1,26 @@
+﻿{
+    "defaults":  {
+                     "fontFace":  "JetBrainsMono Nerd Font Mono",
+                     "colorScheme":  "Catppuccin Mocha",
+                     "opacity":  31,
+                     "useAcrylic":  true
+                 },
+    "profiles":  [
+                     {
+                         "name":  "Windows PowerShell",
+                         "fontSize":  11,
+                         "background":  "backgrounds/hollowknight.png",
+                         "backgroundOpacity":  0.3,
+                         "backgroundStretch":  "uniform"
+                     },
+                     {
+                         "name":  "Command Prompt",
+                         "fontFace":  "JetBrainsMono Nerd Font Mono",
+                         "fontSize":  11,
+                         "colorScheme":  "Catppuccin Mocha",
+                         "background":  "backgrounds/cloud.png",
+                         "backgroundOpacity":  0.3,
+                         "backgroundStretch":  "uniform"
+                     }
+                 ]
+}
