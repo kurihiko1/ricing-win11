@@ -1,26 +1,166 @@
-﻿{
-    "defaults":  {
-                     "fontFace":  "JetBrainsMono Nerd Font Mono",
-                     "colorScheme":  "Catppuccin Mocha",
-                     "opacity":  31,
-                     "useAcrylic":  true
-                 },
-    "profiles":  [
-                     {
-                         "name":  "Windows PowerShell",
-                         "fontSize":  11,
-                         "background":  "backgrounds/hollowknight.png",
-                         "backgroundOpacity":  0.3,
-                         "backgroundStretch":  "uniform"
-                     },
-                     {
-                         "name":  "Command Prompt",
-                         "fontFace":  "JetBrainsMono Nerd Font Mono",
-                         "fontSize":  11,
-                         "colorScheme":  "Catppuccin Mocha",
-                         "background":  "backgrounds/cloud.png",
-                         "backgroundOpacity":  0.3,
-                         "backgroundStretch":  "uniform"
-                     }
-                 ]
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [],
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+    "initialCols": 140,
+    "initialRows": 35,
+    "keybindings":
+    [
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "Terminal.FindText",
+            "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        }
+    ],
+    "newTabMenu":
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles":
+    {
+        "defaults":
+        {
+            "backgroundImage": null,
+            "colorScheme": "Catppuccin Mocha",
+            "font":
+            {
+                "face": "JetBrainsMono Nerd Font Mono"
+            },
+            "opacity": 31,
+            "useAcrylic": true
+        },
+        "list":
+        [
+            {
+                "backgroundImage": "C:\\Users\\shit\\Downloads\\hollowknight.png",
+                "backgroundImageAlignment": "bottomRight",
+                "backgroundImageOpacity": 0.3,
+                "backgroundImageStretchMode": "uniform",
+                "colorScheme": "Catppuccin Mocha",
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "experimental.retroTerminalEffect": false,
+                "font":
+                {
+                    "size": 11
+                },
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell",
+                "opacity": 0,
+                "scrollbarState": "visible",
+                "tabTitle": "RADAHN",
+                "useAcrylic": true
+            },
+            {
+                "backgroundImage": "C:\\Users\\shit\\Downloads\\cloud.png",
+                "backgroundImageAlignment": "bottomRight",
+                "backgroundImageOpacity": 0.3,
+                "backgroundImageStretchMode": "uniform",
+                "colorScheme": "Catppuccin Mocha",
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "cursorColor": null,
+                "cursorShape": "bar",
+                "font":
+                {
+                    "face": "JetBrainsMono Nerd Font Mono",
+                    "size": 11
+                },
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt",
+                "opacity": 0,
+                "padding": "14, 12, 14, 12",
+                "scrollbarState": "hidden",
+                "tabTitle": "RADAHN",
+                "useAcrylic": true
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
+                "guid": "{6b77bedc-9ca1-5d06-be87-419ba7a4f598}",
+                "hidden": false,
+                "name": "Developer Command Prompt for VS 2022",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{92cbfb12-a39b-5c40-8f97-4788f2bf9ac0}",
+                "hidden": false,
+                "name": "Developer PowerShell for VS 2022",
+                "source": "Windows.Terminal.VisualStudio"
+            }
+        ]
+    },
+    "schemes":
+    [
+        {
+            "background": "#090B16",
+            "black": "#101525",
+            "blue": "#82B9FF",
+            "brightBlack": "#53617D",
+            "brightBlue": "#A8CEFF",
+            "brightCyan": "#A6F4FA",
+            "brightGreen": "#B5F2C5",
+            "brightPurple": "#D8BBFF",
+            "brightRed": "#FF8DA8",
+            "brightWhite": "#FFFFFF",
+            "brightYellow": "#FFE5A9",
+            "cursorColor": "#CBA6F7",
+            "cyan": "#83E8F2",
+            "foreground": "#DCE6FF",
+            "green": "#9BE7B1",
+            "name": "Abyss CMD",
+            "purple": "#C5A0FF",
+            "red": "#FF6B91",
+            "selectionBackground": "#435C85",
+            "white": "#DCE6FF",
+            "yellow": "#F9D58B"
+        },
+        {
+            "background": "#1E1E2E",
+            "black": "#45475A",
+            "blue": "#89B4FA",
+            "brightBlack": "#585B70",
+            "brightBlue": "#89B4FA",
+            "brightCyan": "#94E2D5",
+            "brightGreen": "#A6E3A1",
+            "brightPurple": "#F5C2E7",
+            "brightRed": "#F38BA8",
+            "brightWhite": "#A6ADC8",
+            "brightYellow": "#F9E2AF",
+            "cursorColor": "#F5E0DC",
+            "cyan": "#94E2D5",
+            "foreground": "#CDD6F4",
+            "green": "#A6E3A1",
+            "name": "Catppuccin Mocha",
+            "purple": "#F5C2E7",
+            "red": "#F38BA8",
+            "selectionBackground": "#585B70",
+            "white": "#BAC2DE",
+            "yellow": "#F9E2AF"
+        }
+    ],
+    "showTabsInTitlebar": true,
+    "theme": "system",
+    "themes": [],
+    "useAcrylicInTabRow": true
 }
